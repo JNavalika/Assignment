@@ -1,0 +1,13 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Success</title></head>
+<body>
+  <h2 th:text="${message}">Success</h2>
+  <div>
+    <p th:if="${account}">Account: <span th:text="${account.accountNumber}"></span> balance: <span th:text="${account.balance}"></span></p>
+    <p th:if="${fromAccount}">From: <span th:text="${fromAccount.accountNumber}"></span></p>
+    <p th:if="${toAccount}">To: <span th:text="${toAccount.accountNumber}"></span></p>
+  </div>
+  <a href="/login">Home</a>
+</body>
+</html>

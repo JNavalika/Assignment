@@ -1,0 +1,10 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Balance</title></head>
+<body>
+  <h2>Balance</h2>
+  <p>Account: <span th:text="${account.accountNumber}"></span></p>
+  <p>Balance: <span th:text="${account.balance}"></span></p>
+  <a href="/login">Back</a>
+</body>
+</html>

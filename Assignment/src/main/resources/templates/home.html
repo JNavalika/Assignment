@@ -1,0 +1,14 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Home</title></head>
+<body>
+  <h2>Welcome</h2>
+  <p>Use the forms below to perform banking actions:</p>
+  <ul>
+    <li><a href="/account/deposit">Deposit</a></li>
+    <li><a href="/account/withdraw">Withdraw</a></li>
+    <li><a href="/account/transfer">Transfer</a></li>
+    <li>Check Balance: <form action="/account/balance" method="get"><input name="acctNo"/><button>Check</button></form></li>
+  </ul>
+</body>
+</html>

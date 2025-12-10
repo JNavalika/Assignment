@@ -1,0 +1,13 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Transfer</title></head>
+<body>
+  <h2>Transfer</h2>
+  <form method="post" action="/account/transfer">
+    <label>From Account: <input name="fromAcct"/></label><br/>
+    <label>To Account: <input name="toAcct"/></label><br/>
+    <label>Amount: <input name="amount"/></label><br/>
+    <button type="submit">Transfer</button>
+  </form>
+</body>
+</html>
